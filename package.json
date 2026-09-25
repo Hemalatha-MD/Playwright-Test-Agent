@@ -1,6 +1,8 @@
 {
   "devDependencies": {
-    "@playwright/test": "^1.63.0"
+    "@playwright/test": "^1.63.0",
+    "dotenv": "^8.2.0",
+    "node-fetch": "^3.3.2"
   },
   "scripts": {
     "test:e2e": "playwright test",
